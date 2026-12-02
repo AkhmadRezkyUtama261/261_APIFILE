@@ -101,7 +101,9 @@ return res.status(200).json({
         message: error.message
     });
 }
+}
 
 module.exports = {
-    register, login };
-}
+    register,
+    login
+};

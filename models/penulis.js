@@ -24,7 +24,7 @@ timestamps: true
 });
 Penulis.associate = (models) => {
 Penulis.hasMany (models.Komik, {
-foreignkey: "penulis_id",
+foreignKey: "penulis_id",
 as: "komik"
 });
 };
